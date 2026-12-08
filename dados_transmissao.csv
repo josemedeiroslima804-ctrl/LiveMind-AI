@@ -1,0 +1,8 @@
+horario,audiencia,latencia_ms,buffer_percent,reclamacoes,uso_cpu,evento
+20:00,500000,45,1,20,48,Pré-jogo
+20:05,515000,48,1,30,52,Hino nacional
+20:10,530000,52,2,40,58,Início do jogo
+20:15,540000,55,2,55,60,Gol Brasil
+20:20,420000,180,18,680,91,Instabilidade
+20:25,410000,210,24,930,95,Instabilidade
+20:30,505000,50,2,35,56,Problema resolvido

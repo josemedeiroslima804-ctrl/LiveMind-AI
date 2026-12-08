@@ -1,0 +1,19 @@
+RELATÓRIO DE INCIDENTE - LIVEMIND AI
+========================================
+
+Horário: 20:25
+Evento: Instabilidade
+
+Resumo:
+A IA identificou um aumento anormal de latência, buffer e reclamações, indicando uma possível instabilidade na transmissão.
+
+Impacto esperado:
+- Queda de audiência
+- Insatisfação dos usuários
+
+Ações sugeridas:
+- Verificar infraestrutura de streaming
+- Monitorar CDN
+- Acionar equipe técnica
+
+Confiança da análise: 93%

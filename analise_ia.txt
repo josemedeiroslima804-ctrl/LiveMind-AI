@@ -1,0 +1,37 @@
+
+ANÁLISE IA - LIVEMIND AI
+========================
+
+Evento analisado:
+Instabilidade
+
+Horário:
+20:25
+
+Diagnóstico:
+
+A IA identificou uma possível instabilidade
+na transmissão.
+
+Indicadores analisados:
+
+- Audiência: 410000
+- Latência: 210 ms
+- Buffer: 24%
+- Reclamações: 930
+- Uso de CPU: 95%
+
+Conclusão:
+
+Existe uma forte correlação entre aumento
+de latência, crescimento de reclamações
+e queda de audiência.
+
+Recomendação:
+
+- Verificar infraestrutura de streaming.
+- Monitorar CDN.
+- Acionar equipe técnica.
+
+Confiança da análise:
+93%
